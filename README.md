@@ -26,11 +26,9 @@ This is my personal GitHub. Most of my work lives in private repositories that b
 
 ### Public projects
 
-| Project | What it is |
-|---|---|
-| [mcp-tap-docs](https://github.com/MohammedAfifi0/mcp-tap-docs) | An MCP server that searches and reads the Tap Payments developer docs on demand, without bundling them. Python, MIT. |
-| [mushteri](https://github.com/MohammedAfifi0/mushteri) | An Arabic voice agent that answers real phone calls, built on Twilio, Azure Speech, Groq and Pipecat. |
-| [My site](https://mohammedafifi0.github.io) | How I build, on one page. |
+- [mcp-tap-docs](https://github.com/MohammedAfifi0/mcp-tap-docs): an MCP server that searches and reads the Tap Payments developer docs on demand, without bundling them. Python, MIT.
+- [mushteri](https://github.com/MohammedAfifi0/mushteri): an Arabic voice agent that answers real phone calls, built on Twilio, Azure Speech, Groq and Pipecat.
+- [My site](https://mohammedafifi0.github.io): how I build, on one page.
 
 ### Tools
 
